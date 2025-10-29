@@ -108,5 +108,5 @@ Se ativado, o projeto pode ser visualizado online em:
 **Autor:** Yuri Frois  
 **Curso:** Análise e Desenvolvimento de Sistemas  
 **Instituição:** Cruzeiro do Sul Virtual  
-**Unidade Curricular:** Fundamentos de Desenvolvimento de Web  
+**Unidade Curricular:** Desenvolvimento Front-End Para Web  
 **Ano:** 2025  

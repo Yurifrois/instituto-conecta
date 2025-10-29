@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início · Instituto Conecta</title>
+  <meta name="description" content="ONG Instituto Conecta — educação, tecnologia e cidadania.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="logo" href="index.html">Instituto Conecta</a>
+      <nav aria-label="principal">
+        <button class="menu-toggle" aria-controls="menu" aria-expanded="false">Menu</button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Seja voluntário</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container" tabindex="-1">
+
+    <section class="hero" aria-labelledby="boasvindas">
+      <div class="hero-img" style="background-image: url('_images/instituto.jpg');"></div>
+      <div class="hero-text">
+        <h1 id="boasvindas">Educação, Tecnologia e Cidadania</h1>
+        <p>Construímos oportunidades por meio de cursos gratuitos, mentoria e projetos comunitários. Junte-se a nós!</p>
+        <p class="botoes">
+          <a class="btn" href="cadastro.html">Quero ser voluntário</a>
+          <a class="btn secundario" href="projetos.html">Conhecer projetos</a>
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="missao">
+      <h2 id="missao">Nossa missão</h2>
+      <p>Promover inclusão social através da educação e do acesso à tecnologia, apoiando jovens e mulheres em situação de vulnerabilidade com formação, redes de apoio e oportunidades.</p>
+      <ul class="metricas">
+        <li><strong>+1200</strong><span>Pessoas impactadas</span></li>
+        <li><strong>85%</strong><span>Conclusão em cursos</span></li>
+        <li><strong>200</strong><span>Voluntários ativos</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="destaques">
+      <h2 id="destaques">Destaques</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="_images/trio.jpg" alt="Jovens estudando em laptops">
+          <h3>Conecta Jovem</h3>
+          <p>Introdução à programação e competências digitais para o primeiro emprego.</p>
+          <a class="btn pequeno" href="projetos.html#conecta-jovem">Ver detalhes</a>
+        </article>
+        <article class="card">
+          <img src="_images/horta.jpg" alt="Horta comunitária colaborativa">
+          <h3>Horta Tech</h3>
+          <p>Educação ambiental com sensores de baixo custo e horta comunitária.</p>
+          <a class="btn pequeno" href="projetos.html#horta-tech">Ver detalhes</a>
+        </article>
+        <article class="card">
+          <img src="_images/maos.jpg" alt="Mãos unidas em roda">
+          <h3>Transparência</h3>
+          <p>Relatórios públicos, prestação de contas e newsletter mensal.</p>
+          <a class="btn pequeno" href="projetos.html#transparencia">Ver detalhes</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Instituto Conecta — CNPJ 00.000.000/0001-00</p>
+      <address>
+        Contato:
+        <a href="mailto:contato@institutoconecta.org">contato@institutoconecta.org</a>
+        · (11) 4000-0000 · Rua Exemplo, 123 — São Paulo/SP
+      </address>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js" defer></script>
+</body>
+</html>

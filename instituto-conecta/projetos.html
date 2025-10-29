@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projetos · Instituto Conecta</title>
+  <meta name="description" content="ONG Instituto Conecta — educação, tecnologia e cidadania.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="logo" href="index.html">Instituto Conecta</a>
+      <nav aria-label="principal">
+        <button class="menu-toggle" aria-controls="menu" aria-expanded="false">Menu</button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+          <li><a href="cadastro.html">Seja voluntário</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container" tabindex="-1">
+
+    <section aria-labelledby="titulo-projetos">
+      <h1 id="titulo-projetos">Projetos</h1>
+
+      <article id="conecta-jovem" class="projeto">
+        <header>
+          <h2>Conecta Jovem</h2>
+          <p class="meta">Educação e empregabilidade</p>
+        </header>
+        <img src="_images/trio.jpg" alt="Turma de jovens em workshop de tecnologia">
+        <p>Curso gratuito de fundamentos da web, lógica e cidadania digital. Inclui mentoria e apoio à inserção no mercado.</p>
+        <details>
+          <summary>Indicadores</summary>
+          <ul>
+            <li>300 matrículas/ano</li>
+            <li>Taxa de conclusão: 82%</li>
+            <li>Inserção em estágios: 48%</li>
+          </ul>
+        </details>
+      </article>
+
+      <article id="horta-tech" class="projeto">
+        <header>
+          <h2>Horta Tech</h2>
+          <p class="meta">Meio ambiente e tecnologia</p>
+        </header>
+        <img src="_images/horta.jpg" alt="Horta comunitária com canteiros coloridos">
+        <p>Integra educação ambiental, cultivo de alimentos e sensores simples para medir umidade, temperatura e pluviosidade.</p>
+        <details>
+          <summary>Indicadores</summary>
+          <ul>
+            <li>7 hortas ativas</li>
+            <li>2 toneladas de alimentos doados</li>
+            <li>Oficinas mensais abertas</li>
+          </ul>
+        </details>
+      </article>
+
+      <article id="transparencia" class="projeto">
+        <header>
+          <h2>Transparência &amp; Comunicação</h2>
+          <p class="meta">Governança</p>
+        </header>
+        <img src="_images/maos.jpg" alt="Mãos em roda simbolizando união">
+        <p>Relatórios trimestrais, prestação de contas anual auditada e canal aberto para dúvidas da sociedade.</p>
+        <ul class="lista-transparencia">
+          <li>Relatórios de atividades</li>
+          <li>Prestação de contas</li>
+          <li>Newsletter mensal</li>
+        </ul>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="ano"></span> Instituto Conecta — CNPJ 00.000.000/0001-00</p>
+      <address>
+        Contato:
+        <a href="mailto:contato@institutoconecta.org">contato@institutoconecta.org</a>
+        · (11) 4000-0000 · Rua Exemplo, 123 — São Paulo/SP
+      </address>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js" defer></script>
+</body>
+</html>

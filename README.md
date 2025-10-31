@@ -19,7 +19,10 @@ Este projeto foi criado como parte das **Experiências Práticas da disciplina d
 │   └── styles.css      # Estilos, layout e design system do site
 │
 ├── js/
-│   └── script.js       # Interações, eventos e validações em JavaScript
+│   ├── main.js         # Script principal de inicialização
+│   ├── formHandler.js  # Validação e envio do formulário de voluntário
+│   ├── modal.js        # Sistema de modais e toasts (feedback visual)
+│   └── storage.js      # Armazenamento de dados no localStorage
 │
 ├── _images/            # Imagens otimizadas utilizadas no site
 │   ├── instituto.jpg
